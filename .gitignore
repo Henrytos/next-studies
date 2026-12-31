@@ -1,2 +1,4 @@
 node_modules
 .next
+# variaveis de ambiente
+.env
